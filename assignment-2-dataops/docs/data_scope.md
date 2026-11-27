@@ -81,7 +81,7 @@ A random seed of 42 was set for the baseline synthetic dataset. The original dat
 
 The saved raw data sets can be reprocessed using the same pipeline, to verify reproducibility. But to regenerate the original data generation from the random seed would also require the original data generation code and its dependencies.
 
-As this is a synthetic dataset, it is not possible to show actual student behaviour, institutional differences, demographic fairness or real world predictive accuracy. Before deployment to the real world, such further evaluation with representative and properly authorized academic data would be required.
+As this is a synthetic dataset, it is not possible to show actual student behaviour, institutional differences, demographic fairness or real world predictive accuracy. Before deployment to the real world, such further evaluation with representative and properly authorised academic data would be required.
 
 ## 1.9 Relationship to Assignment 1 Requirements
 
