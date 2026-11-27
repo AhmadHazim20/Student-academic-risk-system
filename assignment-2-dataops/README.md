@@ -118,19 +118,19 @@ The controlled failure deliberately introduces an invalid attendance rate of 120
 
 The dataset manifest records release IDs, versions, source identifiers, SHA-256 checksums, row counts, transformation parameters, timestamps and code identifiers.
 
-Lineage metadata identifies the raw source, validation stage, preprocessing stage and final processed output.
+Lineage metadata specify the raw source, validation stage, preprocessing stage and final processed output.
 
-The deterministic ingestion and preprocessing scripts must produce identical processed CSV content when executed against the same valid input and configuration.
+When the same valid input and configuration is used, the contents of the processed CSV file should be identical between the deterministic ingestion and preprocessing scripts.
 
 ## 9. GitHub Actions
 
 Workflow: **Assignment 2 - Data Quality Gate**
 
-The workflow verifies committed release identities, runs ingestion and preprocessing, executes automated quality tests, validates both releases and verifies dataset reproducibility.
+The workflow validates commited relelase identities, performs ingestion and preprocessing, performs automated quality tests and verifies release or verifies reproducibility of the datasets.
 
-The workflow is configured to run on changes to the main branch, pull requests and manual execution.
+The workflow runs on push to main, pull requests and manual run.
 
-Successful GitHub Actions runs provide automated CI evidence.
+Running Github actions successfully gives you automated evidence of CI.
 
 ## 10. Data Governance and Ethics
 
@@ -138,7 +138,7 @@ Only synthetic academic records are included.
 
 The dataset must not be used for real student grading, discipline or other consequential decisions.
 
-Dataset changes require documentation and review. The current project includes a schema-compatible addition of three synthetic records and an example of an ethically unacceptable proposal involving real student email addresses.
+Dataset changes require documentation and review. The current project contains a schema consistent addition of three synthetic records including an example of a schema inconsistent but ethically questionable addition of real student email addresses.
 
 The synthetic risk labels are not validated real-world academic outcomes.
 
@@ -146,22 +146,22 @@ The synthetic risk labels are not validated real-world academic outcomes.
 
 The dataset is artificially generated and deliberately balanced.
 
-The DataOps tests demonstrate data quality checks and pipeline reproducibility; they do not establish real-world machine-learning accuracy, fairness or institutional readiness.
+The DataOps tests demonstrate data quality checks and pipeline reproducibility but do not reflect actual machine learning accuracy, fairness or institutional readiness.
 
-The original data-generation notebook or script should be retained alongside this repository if full regeneration of the initial synthetic source from its random seed is required.
+If it is necessary to completely regenrate the initial synthetic source, the original data generation notebook or script is to be kept with this repository.
 
 ## 12. Relationship to Assignment 1
 
-This project extends the requirements, acceptance criteria, risks and architecture identified in Assignment 1.
+This project is construct upon the requirements, acceptance criteria, risks and architecture from assignment 1.
 
-The DataOps package supports the system's data preparation and governance needs but does not replace the proposed human review and decision-making controls.
+The DataOps package is for data preparation and data governance and is not intended to replace the proposed data review and data makin decision controls.
 
-Detailed mappings are provided in `docs/traceability.csv`.
+traceability is provided in detail in `docs/traceability.csv`.
 
 ## 13. Generative AI Declaration
 
-Generative AI assistance was used during development to help explain DataOps concepts, draft documentation, suggest Python implementations and troubleshoot errors.
+The development of this assignment was assisted with the help of generative AI to explain DataOps concepts, provide suggestion for implementing the comcepts in pyhton, troubleshooting error and others.
 
-Adopted outputs were reviewed, modified where necessary and checked using Google Colab, automated tests and GitHub Actions.
+Adopted output were reviewed, adapted when needed and tested with automated tests and github actions with google colab.
 
-The submitted report contains a more detailed record of prompts, adopted outputs and justifications.
+A more detailed record of prompts, adopted outputs and justifications in included in the report submitted in KALAM.
