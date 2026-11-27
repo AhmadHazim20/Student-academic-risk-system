@@ -83,13 +83,9 @@ The current DataOps package does not implement a complete institutional authenti
 
 ## 9. Representation and Bias Risks
 
-The baseline dataset contains equally represented Low, Medium and High risk categories.
+The baseline dataset contains equally represented Low, Medium and High risk categories.This intentionally balanced distribution may misrepresent the frequency of academic risks in real student populations.The classification rules also rely on manually selected thresholds that have not been validated as institutional policy.No real demographic fairness evaluation has been conducted.
 
-This intentionally balanced distribution may misrepresent the frequency of academic risks in real student populations.
-
-The classification rules also rely on manually selected thresholds that have not been validated as institutional policy.
-
-No real demographic fairness evaluation has been conducted.
+In real situation, the system could be used with real students and incorrect risk calssifications may result in an inappropriate decision on academic supprot. A student in need of support may not be identified and another student could be labelled as high risk student. these risks could be minimise by evaluating the system with representative academic data before deployment. The use of the system should not be the final decision to label a student as hiogh risk or other but as a recommendation for the lecturer and academic advisors.
 
 ## 10. Data Quality Controls
 
@@ -111,21 +107,19 @@ The privacy-related schema test checks for prohibited column names, but it does 
 
 ## 11. Retention and Security
 
-The synthetic dataset is maintained in a version-controlled repository for academic assessment and reproducibility.
+The synthetic dataset is maintained in a version-controlled repository for academic assessment and reproducibility.The researcher should review retained working copies after assessment and remove unnecessary local duplicates.For real student records, retention periods, storage security, access permissions and deletion procedures would require an approved institutional policy.
 
-The researcher should review retained working copies after assessment and remove unnecessary local duplicates.
-
-For real student records, retention periods, storage security, access permissions and deletion procedures would require an approved institutional policy.
+The researcher must keep and update the synthetic data and documentation during the assignment. Dataset releases are kept on Github to facilitate verifiability and reproducibility. Temporary working files and local copies of unnecessary documents should be assessed and deleted after assessment.
 
 ## 12. Governance and Approval
 
-Dataset changes must be documented in docs/change_record.md.
+Dataset changes must be documented in docs/change_record.md. Schema compatibility, data quality results, privacy risks, lineage and reproducibility must be inspected before approving a release. Breaking or ethically unacceptable changes must be rejected or quarantined pending further review. The dataset manifest records release identifiers, checksums and transformation information.
 
-The schema compatibility, data quality results, privacy risks, lineage and reproducibility must be inspect before approving a release.
+Automated validation test were used to evaluate the inclusion of the three synthetic records for DCR-001 by utilising the existing data contract. All nine test come out as passed and workfloe in github was successful with the updated dataset.
 
-Breaking or ethically unacceptable changes must be rejected or quarantined pending further review.
+For DCR-002 , the inclusion of actual student email addresses in the dataset that is being share publicaly. this change was turned down as to concern for student privacy leakage and it conflict with the requirements of the existing schema.
 
-The dataset manifest records release identifiers, checksums and transformation information.
+if a dataset did not pass validation, it should not be published as validated data set untuil the issue is resolved. any changes which involve actual student data needs to be halted and be sent for governance review.
 
 ## 13. Limitations
 
