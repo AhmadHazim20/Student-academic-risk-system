@@ -81,44 +81,44 @@ These thresholds are not academic policies, but assumptions that can be used to 
 
 ## 5. Data Quality Constraints
 
-All Seven fields are required. All nulls, duplicate student identifier, unexpected columns, malformed values and values outside the specified range are disallowed.
+Each seven of the fields must be completed. All nulls, duplicate stduentts identifier, unexpected columns, malformed values and values out of range are not allowed.
 
-The 'risk_label' recorded should correspond to the documentation of the classification rule for the student's academic indicators.
+The 'risk label' recorded should correspond  to the documentation of the classification rule for the student's academic indicators.
 
-Processing the raw source shall not alter its content. Processed data with invalid datasets should not be released as validated data.
+Processing the raw source shall not alter its content. Not publish processed data with invalid datasets as validated data.
 
 ## 6. Sensitive Data Classification
 
-All the fields indicated in the submitted data set represent synthetic (simulated) data and are considered non-personal.
+all data elements contained in the dataset submitted are synthetic and are not personal or real data.
 
-In the real institutional environment, however, student identifiers, attendance records and academic performance information would be sensitive.
+But in the real situation setting, the student ID, attendance and academic performance data would be sensitive.
 
-When applied to real data, there would be access restrictions, retention policies and institutional approval, and the prototype would require appropriate consent or other lawful authorization.
+In real data applications, there would be access limitations, retention policies, institutional approbation and the prototype would have to be applied with consent or other lawful authorisation.
 
 ## 7. Data Ownership and Governance
 
 The project researcher will be responsible for synthetic data and technical documentation.
 
-In an actual deployment, an academic institution should have a data owner and data steward to whom it can report.
+In real deployment, there should be a data owner and a data steward within an academic institution to which it can report.
 
-The changes in the schema, field constraints, label definitions and rules for generating data should be reviewed and recorded before the approval of a new dataset release.
+The changes in the schema, field constraints, label definitaions and rules for generating data should be reviewed and recorded before the approval of a new dataset release.
 
 ## 8. Version Control
 
-The baseline schema version is `1.0.0`.
+The default schema version is `1.0.0`.
 
-Major schema version increment – changes that will cause problems if you don't upgrade. Breaking changes like the removal of a required field or the change in meaning of a field.
+Major schema version increment changes that will cause problems if not upgraded. Breaking changes such as removal of a required field or the change in the meaning of a field.
 
-Document, test, and approve - for release: changes compatible.
-
-Version of the dataset will be recorded separately to schema versions in the dataset manifest for dataset release versions.
+Schema versions will be recorded separately to the versions of the dataset in the dataset manifest for releases of the dataset.
 
 ## 9. Limitations
 
-The data is hypothetical and not reflective of actual institutional results.
+Data is illustrative and does not represent the actual results of any particular instituion.
 
-Data passing the documented data quality tests does not indicate the fairness, academic appropriateness or predictive value of the risk classification rules.
+The data that has passed the documented data quality checks does not reflect the fairness, academic appropriateness or predictive value of the risk classification rules.
 
-Data should not be used for actual academic judgements without further checks and institutional control.
+Data should not be used for the actual academic judgements without further checks and institutional control.
+
+The dataset is not to be used for real academic decisions without futher validation and institutional governance.
 
 The dataset must not be used for real academic decisions without further validation and institutional governance.
