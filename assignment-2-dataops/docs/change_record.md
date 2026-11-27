@@ -8,7 +8,7 @@
 | **Baseline Release** | 1.0.0                                                               |
 | **Updated Release**  | 1.1.0                                                               |
 | **Schema Version**   | 1.0.0                                                               |
-| **Change Type**      | Schema-compatible dataset update                                    |
+| **Change Type**      | Schema compatible dataset update                                    |
 | **Change Owner**     | Student Researcher                                                  |
 | **Reviewer**         | Student Researcher acting as Prototype Data Steward                 |
 | **Review Date**      | 17 November 2026                                                    |
@@ -57,7 +57,7 @@ Review evidence must include:
 
 **Justification:** The three added synthetic students records are all aprt of teh same data contract and do not change the schema, so the dataset update was approved. There were 120 records, but this changed to 123 records with the original records remain untouched. All nine automated daat quality tests were successful and the Github Actions workflow was successful. The new dataset also met the reproducibility criteria and there was no actual student data added.
 
-**Approval Scope:** This approval is limited to the synthetic dataset used for academic testing. It does not permit the use of actual student records or real academic decision-making.
+**Approval Scope:** This approval is limited to the synthetic dataset used for academic testing. It does not permit the use of actual student records or real academic decision making.
 
 ---
 
@@ -75,7 +75,7 @@ The change introduces a field that is not permitted by the current schema.
 
 The existing contract prohibits unexpected fields. Consequently, the ingestion pipeline should reject the modified schema.
 
-The schema test would also detect the mismatch, and the privacy-related test would identify the prohibited email field.
+The schema test would also detect the mismatch, and the privacy related test would identify the prohibited email field.
 
 This change was evaluated as a proposed design scenario and was not adopted in either dataset release. The new field would be rejected with the current data contract and rules because it is not allowed to have unexpected columns in the data contract.
 
@@ -107,8 +107,8 @@ A future request to process real student information would require an approved i
 | Change ID | Assignment 1 Criteria | Related Risks | DataOps Verification | Release and Decision |
 |---|---|---|---|---|
 | DCR-001 | AC-02, AC-04 | R1, R5, R7 | Data contract validation, nine quality tests, checksum and reproducibility verification | Release 1.1.0, approved for synthetic prototype testing |
-| DCR-002 | AC-04, AC-05 | R4 | Schema restrictions and privacy-related validation rules | Not released, rejected in proposed design review |
+| DCR-002 | AC-04, AC-05 | R4 | Schema restrictions and privacy related validation rules | Not released, rejected in proposed design review |
 
-DCR-001 demonstrates how a schema-compatible dataset update can be validated and documented without affecting the original records. DCR-002 demonstrates how a proposed change involving personal information should be rejected before implementation.
+DCR-001 demonstrates how a schema compatible dataset update can be validated and documented without affecting the original records. DCR-002 demonstrates how a proposed change involving personal information should be rejected before implementation.
 
 Detailed traceability is maintained in `docs/traceability.csv`.
