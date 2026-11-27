@@ -81,44 +81,54 @@ These thresholds are not academic policies, but assumptions that can be used to 
 
 ## 5. Data Quality Constraints
 
-Each seven of the fields must be completed. All nulls, duplicate stduentts identifier, unexpected columns, malformed values and values out of range are not allowed.
+Each of the seven fields must be filled in and must have valid values.Null values, duplicate stdeunt identifieers, unexpected columns, invalid data fromats and values outside the permitted ranges are not allowed.
 
 The 'risk label' recorded should correspond  to the documentation of the classification rule for the student's academic indicators.
 
-Processing the raw source shall not alter its content. Not publish processed data with invalid datasets as validated data.
+Processing the raw source shall not alter its content.
+
+The ingestion process should reject the dataset if there are invalid values or if the dataset does not meet the data contract. The dataset should only be reprocessed when the problems has been resolved and the validation repeated.
+
+This is demonstrate in the controlled failure test by setting an attendance rate of 120 which is outside of the 0 to 100 range and is not accepted.
 
 ## 6. Sensitive Data Classification
 
-all data elements contained in the dataset submitted are synthetic and are not personal or real data.
+No attempt to include real student data has been made in the dataset submitted.
 
-But in the real situation setting, the student ID, attendance and academic performance data would be sensitive.
+In real academic setting, student ID, attendance and assessment data would need to be suitably protected.
 
-In real data applications, there would be access limitations, retention policies, institutional approbation and the prototype would have to be applied with consent or other lawful authorisation.
+Where used with real student records, the institution would have to determine a suitable lawful basis for processing, restriction on access, retention and institutional approval.
 
 ## 7. Data Ownership and Governance
 
-The project researcher will be responsible for synthetic data and technical documentation.
+The researcher is to ensure the synthetic dataset is maintained as well as technical documentaion and record of dataset versions.
 
-In real deployment, there should be a data owner and a data steward within an academic institution to which it can report.
+The researcher is also the one revieweing proposed changes for this academic prototype. This self reveiw is not considered to be a formal university approval.
 
-The changes in the schema, field constraints, label definitaions and rules for generating data should be reviewed and recorded before the approval of a new dataset release.
+In an actual deployment, the academic institution would have to designate an authorised data owner and data steward.
+
+Modifications to the schema, field constraints, risk label definitaions or data generation rules should be examined and documented prior to the approval of a new dataset release.
+
+The result of the reveiw is documented with the reason in 'docs/change_record.md'
 
 ## 8. Version Control
 
 The default schema version is `1.0.0`.
 
-Major schema version increment changes that will cause problems if not upgraded. Breaking changes such as removal of a required field or the change in the meaning of a field.
+releases of datasets are independent of schema releases. Releases 1.0.0 includes 120 synthetic records adn release 1.1.0 includes 123 records.
 
-Schema versions will be recorded separately to the versions of the dataset in the dataset manifest for releases of the dataset.
+The updated release introduce three new records but does not alter fields, data types or validation rules. Thus, the schema version is still '1.0.0'.
+
+Major schema version changes such as removal of a requried field or changing the meaning of an existing field will be implemented with a major schema version change and will be subject to a aseparet  reveiw.
+
+The release of teh dataset and the versions of schemas are documented in the dataset manidfest.
 
 ## 9. Limitations
 
-Data is illustrative and does not represent the actual results of any particular instituion.
+The synthetic dataset is designed for academic testing purposes only and is not representative of the actual performance of any students at any school.
 
-The data that has passed the documented data quality checks does not reflect the fairness, academic appropriateness or predictive value of the risk classification rules.
+The dataset met all of the documented data quality checks but the above results do not necessarily means that the academic risk classification rules are fair, accurate or effective in practice.
 
-Data should not be used for the actual academic judgements without further checks and institutional control.
+The dataset was purposefully7divided into three levels of risk and may not match the distribution of academic risks in actual students.
 
-The dataset is not to be used for real academic decisions without futher validation and institutional governance.
-
-The dataset must not be used for real academic decisions without further validation and institutional governance.
+Thus, it is important to note that the dataset should not be considered as a data source for actual academic decisions without further validation, representative data and institutional governance.
