@@ -20,6 +20,8 @@ No real student records were intentionally used. The baseline was generated with
 
 The released CSV files are preserved in the GitHub repository for reproducibility.
 
+The baseline datasets contains 120 simulated students records. Three new synthetic records were added to produced the updated release while still keeping the original records contsant.
+
 ## 3. Data Attributes
 
 The raw dataset contains seven fields:
