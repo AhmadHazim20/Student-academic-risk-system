@@ -6,17 +6,19 @@ AI-Assisted Student Academic Performance Risk Identification System
 
 ## 1.2 Data Purpose
 
-The aim of the dataset is to serve as a resource for building and testing a system based on AI that can identify students at risk of underachivement.
+The aim of this dataset is to facilitate the development and testing of an AI supported system for the identification of students who are at risk of poor performance.
 
-Academic risk classification is achieved through the use of the systems academic indicators such as attendance, assessment, results and assignment completion or submission. Three categories are used for classification which are low, medium and high risk.
+Academic measures include attendance, assessment and assignment completion. The indicators are used to categorise the simulated students records intro three academic risk categories which are low, medium and high risk.
+
+The risk calssifications are designed to help lectruers and academic advisors to consider stdeunst whose academic needs might be greater and who may require further support. The system is not designed to automatically make academic decisions.
 
 ## 1.3 Data Source
 
-This project will involve working with a synthetic dataset of student academic performances for educational testing purpose.
+The student academic performance dataset is synthetic and has been developed for educational testing pruposes.
 
-The dataset will include some not realistic actual student data. This will help preserve a students's privacy and will make it possible to test valid and invalid data in a controlled manner.
+The data in the dataset are simulated academic records and not the actual data collected from academic subjects. This serves to maintain the privacy of the students and anables teh data pipeline to be tested with controlled academic indicators.
 
-The raw dataset will remain intact an untouched prior to preprocessing in order to facilitate data lineage ad reproducibility.
+The original data is stored and not changed during the preprocessing, so the origin of the data can be determined and the data transfomation can be reproduced.
 
 ## 1.4 Data Ownership and Consumers
 
@@ -29,15 +31,15 @@ The raw dataset will remain intact an untouched prior to preprocessing in order 
 | Academic Advisor | Reviews students who may require academic support |
 | AI Developer | Uses validated data for model development and testing |
 
-For this prototype, the student researcher is responsible for generating and managing the synthetic dataset.
+In the present prototype for the academic setting, the student researcher is tasked with developing, maintaining and assessing the synthetic data. The following institutional roles are descriptions of roles appropriate if the system were to be developed for actual use in an academic setting. These are not real world appointments or approvals of this prototype.
 
 ## 1.5 Permitted Data Use
 
-The dataset is designed for academic research. development and prototype applications,  validation and test for DataOps.
+The data set is for research, prototype development, data validation and dataops testing.
 
-May be used for ingestion, preprocessing, data quality checks, risk classifications and reproducibility.
+It can be used for testing data ingestion, data preprocessing, automated quality checks, synthetic risk classification and reproducing risks.
 
-Noe real academic, disciplinary or admission decisions should be based on the dataset. No real student information should be published in the public repository.
+The Data Set should not be used for actual student grading, discipline, admissions or other academic decisions. The publicly shared repository should not contain any actual student information.
 
 ## 1.6 Required Data Fields
 
@@ -71,13 +73,15 @@ The labels are synthetic reference labels for pipeline testing. They are not ind
 
 ## 1.8 Data Assumptions and Limitations
 
-The baseline dataset represent one academic reporting period, one record for each simulated student.
+The baseline dataset is one academic reporting period for one record of each student simulated.
 
-Percentage must be in the range of 0 to 100 in percentage. Required value cannot be null, they must be identified during validation as missing or invalid.
+Percentages must be in the range of 0 to 100. Data validation will identify missing or incorrect required data.
 
-A fixed random seed will be used for the reproducibility generating synthetic records. The data will comprise of various risk categories and typical failure cases.
+A random seed of 42 was set for the baseline synthetic dataset. The original data set consists of 120 records; subsequent release has 123 records in which three synthetic records were added.
 
-It cannot show real student behaviour, differences between institutions, fairness of the demographics or real worlds predictive accuracy. Before deployment for operation, further validation with appropriate authorised real data is requried.
+The saved raw data sets can be reprocessed using the same pipeline, to verify reproducibility. But to regenerate the original data generation from the random seed would also require the original data generation code and its dependencies.
+
+As this is a synthetic dataset, it is not possible to show actual student behaviour, institutional differences, demographic fairness or real world predictive accuracy. Before deployment to the real world, such further evaluation with representative and properly authorized academic data would be required.
 
 ## 1.9 Relationship to Assignment 1 Requirements
 
@@ -100,10 +104,14 @@ It cannot show real student behaviour, differences between institutions, fairnes
 | R5 | Model Drift | Record dataset versions and distribution statistics to support future monitoring |
 | R7 | Untraceable Model Changes | Maintain dataset release IDs, checksums, transformation identifiers and lineage |
 
+The DataOps controls are used to manage risks of data quality and traceability in the existing prototype. But they are not 100% effective at risk reduction, with potential pitfalls of false negative predictions, model drift, or unauthorised access in real deployment. Other tests, monitoring and security measures would need to be put in place before the system could be implemented with real student data.
+
 ## 1.11 Expected DataOps Outcome
 
-The desired product is a data foundation for the student academic risk system that is controlled and reproducible using AI.
+The project is anticipated to develop a data foundation that can be controlled and reproduced to support the AI Assisted Student Academic Performance Risk Identification System.
 
-Preserve raw data, validate academic records, tranform, consistent valid inputs, detect controlled failures and generate documenatation for identification and traceability of datasets.
+In addition to maintaining the original data set, the DataOps pipeline validates the academic records against the data contract, and transforms the valid data to a processed data set. It also identifies bad inputs and logs the version of a dataset, its checksum and its lineage.
 
-Changes in data will be subjected to documentaed review perior to acceptance. Any changes that are invalid or not ethical are to be rejected.
+The suggested changes to data sets should be reviewed and documented before being accepted. Modifications that would be incompatible with the data contract or raise unwarranted privacy concerns should be disallowed.
+
+The DataOps package should include everything needed to replicate the data processing steps and create the resulting data sets so another engineer, if needed, can do the same.
