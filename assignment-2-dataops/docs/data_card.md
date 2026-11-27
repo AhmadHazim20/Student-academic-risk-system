@@ -53,7 +53,7 @@ The dataset is intended for academic DataOps experimentation, automated validati
 
 The dataset must not be used for real student grading, disciplinary decisions, admission decisions or automatic academic intervention.
 
-The assigned risk labels are rule-generated reference categories, not independently verified academic outcomes.
+The assigned risk labels are rule generated reference categories, not independently verified academic outcomes.
 
 ## 6. Privacy and Consent
 
@@ -61,7 +61,7 @@ The dataset contains synthetic student identifiers and simulated academic indica
 
 Consent from real students was not required for generating these fictional records because no real student data was intentionally collected.
 
-For a future real-world deployment, the institution must establish an appropriate lawful basis or consent where required, implement access controls, and obtain institutional approval before processing personal academic records.
+For a future real world deployment, the institution must establish an appropriate lawful basis or consent where required, implement access controls, and obtain institutional approval before processing personal academic records.
 
 The repository must not contain real student names, identity numbers, addresses, phone numbers or other identifying information.
 
@@ -69,7 +69,7 @@ The repository must not contain real student names, identity numbers, addresses,
 
 The submitted synthetic data was generated for this academic project rather than obtained from a third-party dataset provider.
 
-No third-party dataset licence is claimed. Any public reuse should follow the repository's explicitly stated permissions, if any.
+No third party dataset licence is claimed. Any public reuse should follow the repository's explicitly stated permissions, if any.
 
 The student researcher is accountable for the prototype dataset. A real institutional deployment would require a formally designated institutional data owner.
 
@@ -99,17 +99,17 @@ The project uses nine automated tests to verify:
 4. Data validity
 5. Class distribution
 6. Risk label consistency
-7. Privacy-related schema rules
+7. Privacy related schema rules
 8. Processed data consistency
 9. Controlled rejection of invalid attendance
 
 The controlled failure test uses an attendance rate of 120, which exceeds the permitted range.
 
-The privacy-related schema test checks for prohibited column names, but it does not establish that every data value is free of personal information. Additional review would be required before using externally sourced data.
+The privacy related schema test checks for prohibited column names, but it does not establish that every data value is free of personal information. Additional review would be required before using externally sourced data.
 
 ## 11. Retention and Security
 
-The synthetic dataset is maintained in a version-controlled repository for academic assessment and reproducibility.The researcher should review retained working copies after assessment and remove unnecessary local duplicates.For real student records, retention periods, storage security, access permissions and deletion procedures would require an approved institutional policy.
+The synthetic dataset is maintained in a version controlled repository for academic assessment and reproducibility.The researcher should review retained working copies after assessment and remove unnecessary local duplicates.For real student records, retention periods, storage security, access permissions and deletion procedures would require an approved institutional policy.
 
 The researcher must keep and update the synthetic data and documentation during the assignment. Dataset releases are kept on Github to facilitate verifiability and reproducibility. Temporary working files and local copies of unnecessary documents should be assessed and deleted after assessment.
 
@@ -125,10 +125,10 @@ if a dataset did not pass validation, it should not be published as validated da
 
 ## 13. Limitations
 
-The synthetic dataset cannot demonstrate real student behaviour, real-world model accuracy, actual bias across demographic groups or performance in a live academic institution.
+The synthetic dataset cannot demonstrate real student behaviour, real world model accuracy, actual bias across demographic groups or performance in a live academic institution.
 
 Because the reference labels are generated using predetermined rules, agreement with these labels does not establish the predictive validity of a machine learning model.
 
-The original synthetic-data generation notebook or script and its dependency versions should also be preserved if full regeneration from the random seed is required.
+The original synthetic data generation notebook or script and its dependency versions should also be preserved if full regeneration from the random seed is required.
 
 The DataOps package establishes a reproducible data-processing foundation, not a validated operational academic decision system.
