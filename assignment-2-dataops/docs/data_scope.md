@@ -67,7 +67,7 @@ For this prototype, risk labels will be generated using predefined rules:
 | Medium | If not High: attendance below 85%, assessment average below 65%, assignment completion below 80%, at least 1 missing assignment, or a performance decline of at least 10 percentage points |
 | Low | None of the High or Medium conditions apply |
 
-These thresholds are **prototype assumptions**, not officially validated institutional policies. High-risk conditions take priority over medium-risk conditions.
+These thresholds are **prototype assumptions**, not officially validated institutional policies. High risk conditions take priority over medium risk conditions.
 
 The labels are synthetic reference labels for pipeline testing. They are not independently verified measures of actual student academic risk.
 
@@ -98,7 +98,7 @@ As this is a synthetic dataset, it is not possible to show actual student behavi
 
 | Risk ID | Assignment 1 Risk | DataOps Control |
 |---|---|---|
-| R1 | Incorrect academic data | Schema validation, missing-value checks and range validation |
+| R1 | Incorrect academic data | Schema validation, missing value checks and range validation |
 | R2 | False Negative | Document class distribution and limitations of synthetic labels |
 | R4 | Unauthorised Access | Prohibit real student information from the public dataset |
 | R5 | Model Drift | Record dataset versions and distribution statistics to support future monitoring |
