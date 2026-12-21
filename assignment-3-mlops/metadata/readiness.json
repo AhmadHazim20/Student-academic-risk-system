@@ -1,0 +1,22 @@
+{
+  "model_name": "student-academic-risk-classifier",
+  "model_version": "1.0.0",
+  "decision": "NO-GO",
+  "decision_scope": "Future synthetic prototype integration only",
+  "primary_quality_gate": "PASS",
+  "automated_tests": "PASS",
+  "high_risk_false_negatives": 0,
+  "critical_boundary_failures": 3,
+  "reason": "The model has failed or incomplete critical quality evidence and requires further review.",
+  "formal_institutional_approval": false,
+  "review_status": "PENDING_STUDENT_REVIEW",
+  "conditions": [
+    "Commit executable training code and configuration.",
+    "Demonstrate clean execution from the submitted commit.",
+    "Link the model package to the exact training run and commit.",
+    "Verify model checksum and inference contract.",
+    "Keep all real academic decisions out of scope.",
+    "Require an additional institutional review before real-data use."
+  ],
+  "generated_at_utc": "2026-12-21T12:30:17.491775+00:00"
+}

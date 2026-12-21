@@ -1,0 +1,17 @@
+{
+  "experiment_run_id": "A3-20261221T124039Z",
+  "validation_scores": {
+    "Logistic Regression": {
+      "macro_f1": 1.0,
+      "high_risk_recall": 1.0,
+      "accuracy": 1.0
+    },
+    "Decision Tree": {
+      "macro_f1": 1.0,
+      "high_risk_recall": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "selected_model": "Logistic Regression",
+  "selection_policy": "High Risk Recall first; Macro F1 second; retain baseline on tie"
+}

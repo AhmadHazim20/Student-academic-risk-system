@@ -1,0 +1,25 @@
+{
+  "model_name": "student-academic-risk-classifier",
+  "model_version": "1.0.0",
+  "algorithm": "Logistic Regression",
+  "experiment_run_id": "A3-20261221T124039Z",
+  "dataset_release": "1.1.0",
+  "dataset_schema_version": "1.0.0",
+  "dataset_sha256": "0264aea4bbdf0c6727b77f684b5a76f0bb5402bc0f79177eb1b05630e0779fe9",
+  "model_artifact": "models/student-risk-v1.0.0/model.joblib",
+  "model_sha256": "02d24d471046d9e6852b6e71960d04e75deca536a121611740d3e572aff4b035",
+  "training_code_commit": "3ff8ecdf4787916970d15e66155e2f85059f2c8f",
+  "python_version": "3.13.18",
+  "sklearn_version": "1.6.1",
+  "primary_metric": {
+    "name": "macro_f1",
+    "test_value": 1.0
+  },
+  "critical_metric": {
+    "name": "high_risk_recall",
+    "test_value": 1.0
+  },
+  "quality_gate_status": "PASS",
+  "approval_status": "PENDING_MLOPS_REVIEW",
+  "created_at_utc": "2026-12-21T12:40:39.843511+00:00"
+}

@@ -1,0 +1,21 @@
+test_01_clean_model_loading (__main__.ModelPackageTests.test_01_clean_model_loading)
+Model must load in a separate Python process. ... ok
+test_02_valid_input_output_contract (__main__.ModelPackageTests.test_02_valid_input_output_contract)
+Valid input must produce contract-compliant output. ... ok
+test_03_invalid_inputs_rejected (__main__.ModelPackageTests.test_03_invalid_inputs_rejected)
+Invalid inputs must be safely rejected. ... ok
+test_04_minimum_model_quality (__main__.ModelPackageTests.test_04_minimum_model_quality)
+Recompute test metrics from saved model and split. ... ok
+test_05_controlled_checksum_failure (__main__.ModelPackageTests.test_05_controlled_checksum_failure)
+A deliberately corrupted copy must be rejected. ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 7.076s
+
+OK
+
+Evidence: /content/Student-academic-risk-system/assignment-3-mlops/evidence/model_quality_gate.json
+Overall: PASS
+
+
+Return code: 0

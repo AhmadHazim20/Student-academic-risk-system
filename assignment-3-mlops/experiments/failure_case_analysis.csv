@@ -1,0 +1,4 @@
+case_id,failure_mode,expected,predicted,observed_result,possible_harm,mitigation
+S1,High Risk attendance threshold,High,Low,FAILURE,Missing a student whose attendance falls below 70%.,Check boundary behaviour and review attendance evidence.
+S2,High Risk assessment threshold,High,Medium,FAILURE,Missing a student with an assessment average below 50.,Evaluate low-assessment cases and require academic review.
+S3,High Risk missing assignments threshold,High,Low,FAILURE,Missing a student with three outstanding assignments.,Test the missing-assignment rule and require human review.

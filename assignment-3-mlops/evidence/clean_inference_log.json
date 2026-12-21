@@ -1,0 +1,31 @@
+{
+  "timestamp_utc": "2026-12-21T12:14:25.608710+00:00",
+  "model_version": "1.0.0",
+  "valid_case": {
+    "input": {
+      "attendance_rate": 82.0,
+      "assessment_average": 68.0,
+      "assignment_completion_rate": 90.0,
+      "previous_average": 72.0,
+      "missing_assignments": 0
+    },
+    "output": {
+      "risk_label": "Medium",
+      "model_version": "1.0.0"
+    },
+    "return_code": 0,
+    "status": "PASS"
+  },
+  "invalid_case": {
+    "input": {
+      "attendance_rate": 120,
+      "assessment_average": 68.0,
+      "assignment_completion_rate": 90.0,
+      "previous_average": 72.0,
+      "missing_assignments": 0
+    },
+    "return_code": 2,
+    "error": "{\"status\": \"REJECTED\", \"error\": \"attendance_rate is outside the permitted range\"}",
+    "status": "PASS_REJECTED_SAFELY"
+  }
+}

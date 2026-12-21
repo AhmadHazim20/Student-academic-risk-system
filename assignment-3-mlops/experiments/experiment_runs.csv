@@ -1,0 +1,3 @@
+experiment_run_id,model,split,dataset_release,seed,macro_f1,high_risk_recall,accuracy,selection_status,selection_reason
+A3-20261221T124039Z,Logistic Regression,validation,1.1.0,42,1.0,1.0,1.0,SELECTED,Preferred under predefined validation rule
+A3-20261221T124039Z,Decision Tree,validation,1.1.0,42,1.0,1.0,1.0,REJECTED_FOR_PACKAGING,No preferred validation improvement

@@ -1,0 +1,7 @@
+Requirement_or_Risk,Objective,Control,Test_or_Evidence
+AC-01,Predict Low Medium High academic risk,Multiclass model evaluation,final_test_results.json
+R2,Reduce missed High Risk students,High Risk Recall and critical cases,stress_cases.csv
+AC-04 / R1,Reject invalid academic inputs,Inference contract validation,test_03_invalid_inputs_rejected
+R4,Protect student information,Synthetic-only input and permitted-use rules,governance.md
+R7,Maintain model traceability,Model checksum run ID and code commit,selected_model.json
+C2.3,Reject corrupted model artifacts,SHA-256 checksum verification,test_05_controlled_checksum_failure

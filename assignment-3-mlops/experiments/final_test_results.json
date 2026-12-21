@@ -1,0 +1,77 @@
+{
+  "experiment_run_id": "A3-20261221T124039Z",
+  "selected_model": "Logistic Regression",
+  "dataset_release": "1.1.0",
+  "evaluation_split": "test",
+  "test_records": 19,
+  "macro_f1": 1.0,
+  "high_risk_recall": 1.0,
+  "accuracy": 1.0,
+  "class_order": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "confusion_matrix": [
+    [
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      7,
+      0
+    ],
+    [
+      0,
+      0,
+      6
+    ]
+  ],
+  "classification_report": {
+    "Low": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "Medium": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 7.0
+    },
+    "High": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 19.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 19.0
+    }
+  },
+  "validation_scores": {
+    "Logistic Regression": {
+      "macro_f1": 1.0,
+      "high_risk_recall": 1.0,
+      "accuracy": 1.0
+    },
+    "Decision Tree": {
+      "macro_f1": 1.0,
+      "high_risk_recall": 1.0,
+      "accuracy": 1.0
+    }
+  }
+}

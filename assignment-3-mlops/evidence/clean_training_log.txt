@@ -1,0 +1,15 @@
+Execution UTC: 2026-12-21T12:40:40.369872+00:00
+Training source commit: 3ff8ecdf4787916970d15e66155e2f85059f2c8f
+Return code: 0
+
+STDOUT:
+Logistic Regression {'macro_f1': 1.0, 'high_risk_recall': 1.0, 'accuracy': 1.0}
+Decision Tree {'macro_f1': 1.0, 'high_risk_recall': 1.0, 'accuracy': 1.0}
+
+SELECTED: Logistic Regression
+TEST METRICS: {'macro_f1': 1.0, 'high_risk_recall': 1.0, 'accuracy': 1.0}
+QUALITY GATE: PASS
+TRAINING CODE COMMIT: 3ff8ecdf4787916970d15e66155e2f85059f2c8f
+PASS: Reproducible training completed.
+
+STDERR:

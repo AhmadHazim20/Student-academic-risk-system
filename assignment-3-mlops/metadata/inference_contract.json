@@ -1,0 +1,62 @@
+{
+  "contract_version": "1.0.0",
+  "model_name": "student-academic-risk-classifier",
+  "model_version": "1.0.0",
+  "input": {
+    "type": "object",
+    "required_fields": [
+      "attendance_rate",
+      "assessment_average",
+      "assignment_completion_rate",
+      "previous_average",
+      "missing_assignments"
+    ],
+    "additional_properties_allowed": false,
+    "fields": {
+      "attendance_rate": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100
+      },
+      "assessment_average": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100
+      },
+      "assignment_completion_rate": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100
+      },
+      "previous_average": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100
+      },
+      "missing_assignments": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 20
+      }
+    }
+  },
+  "output": {
+    "type": "object",
+    "required_fields": [
+      "risk_label",
+      "model_version"
+    ],
+    "risk_label_values": [
+      "Low",
+      "Medium",
+      "High"
+    ]
+  },
+  "failure_policy": {
+    "invalid_input": "REJECT",
+    "missing_field": "REJECT",
+    "unexpected_field": "REJECT",
+    "invalid_model_checksum": "REJECT"
+  },
+  "usage_scope": "Synthetic academic prototype only"
+}
