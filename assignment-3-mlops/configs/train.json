@@ -1,0 +1,24 @@
+{
+  "dataset_release": "1.1.0",
+  "schema_version": "1.0.0",
+  "features": [
+    "attendance_rate",
+    "assessment_average",
+    "assignment_completion_rate",
+    "previous_average",
+    "missing_assignments"
+  ],
+  "target": "risk_label",
+  "seed": 42,
+  "split": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "primary_metric": "macro_f1",
+  "critical_metric": "high_risk_recall",
+  "prototype_thresholds": {
+    "macro_f1": 0.75,
+    "high_risk_recall": 0.8
+  }
+}
